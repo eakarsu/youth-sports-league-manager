@@ -1,0 +1,30 @@
+{
+  "id": "youth-sports-league-manager",
+  "title": "Youth Sports League Manager App",
+  "industry": "Retail, Commerce & Consumer",
+  "industryId": "retail-commerce-consumer",
+  "specialization": "Youth Sports League Manager",
+  "sourcePlatformGroup": "local-services-platform",
+  "sources": [
+    "AIYouthSportsLeagueManager",
+    "pestControl",
+    "photoapp-eakarsu",
+    "repairShop"
+  ],
+  "featureCount": 177,
+  "candidateFeatureCount": 283,
+  "eliminatedSimilarFeatures": 106,
+  "evidenceCount": 352,
+  "aiPageCount": 0,
+  "sourceAIPageCount": 0,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 1,
+    "seededTables": 10,
+    "seededRows": 158
+  },
+  "visibleFeatureCount": 21,
+  "featureVisibilityMode": "seeded-or-ai"
+}
