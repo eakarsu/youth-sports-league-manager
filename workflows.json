@@ -96,152 +96,152 @@
         {
           "id": "request-intake-001",
           "state": "draft",
-          "reference": "YOUSPOLEA-0001",
-          "subject": "Access — North Region",
+          "reference": "YOUTH-SPOR-0001",
+          "subject": "Access — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo request intake record for north region; verify evidence and next action before completion."
+          "notes": "Demo request intake record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "request-intake-002",
           "state": "draft",
-          "reference": "YOUSPOLEA-0002",
-          "subject": "Access — Enterprise Account",
+          "reference": "YOUTH-SPOR-0002",
+          "subject": "Access — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo request intake record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo request intake record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "request-intake-003",
           "state": "draft",
-          "reference": "YOUSPOLEA-0003",
-          "subject": "Access — Quarterly Cycle",
+          "reference": "YOUTH-SPOR-0003",
+          "subject": "Access — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo request intake record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo request intake record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "request-intake-004",
           "state": "draft",
-          "reference": "YOUSPOLEA-0004",
-          "subject": "Access — Priority Queue",
+          "reference": "YOUTH-SPOR-0004",
+          "subject": "Access — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo request intake record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo request intake record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "request-intake-005",
           "state": "draft",
-          "reference": "YOUSPOLEA-0005",
-          "subject": "Access — Operations Review",
+          "reference": "YOUTH-SPOR-0005",
+          "subject": "Access — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo request intake record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo request intake record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "request-intake-006",
           "state": "draft",
-          "reference": "YOUSPOLEA-0006",
-          "subject": "Access — Customer Request",
+          "reference": "YOUTH-SPOR-0006",
+          "subject": "Access — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo request intake record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo request intake record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "request-intake-007",
           "state": "draft",
-          "reference": "YOUSPOLEA-0007",
-          "subject": "Access — Compliance Check",
+          "reference": "YOUTH-SPOR-0007",
+          "subject": "Access — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo request intake record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo request intake record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "request-intake-008",
           "state": "draft",
-          "reference": "YOUSPOLEA-0008",
-          "subject": "Access — Service Window",
+          "reference": "YOUTH-SPOR-0008",
+          "subject": "Access — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo request intake record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo request intake record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "request-intake-009",
           "state": "draft",
-          "reference": "YOUSPOLEA-0009",
-          "subject": "Access — Quality Sample",
+          "reference": "YOUTH-SPOR-0009",
+          "subject": "Access — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo request intake record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo request intake record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "request-intake-010",
           "state": "draft",
-          "reference": "YOUSPOLEA-0010",
-          "subject": "Access — Management Review",
+          "reference": "YOUTH-SPOR-0010",
+          "subject": "Access — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo request intake record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo request intake record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "request-intake-011",
           "state": "draft",
-          "reference": "YOUSPOLEA-0011",
-          "subject": "Access — Exception Follow-up",
+          "reference": "YOUTH-SPOR-0011",
+          "subject": "Access — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo request intake record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo request intake record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "request-intake-012",
           "state": "draft",
-          "reference": "YOUSPOLEA-0012",
-          "subject": "Access — Evidence Package",
+          "reference": "YOUTH-SPOR-0012",
+          "subject": "Access — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo request intake record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo request intake record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "request-intake-013",
           "state": "draft",
-          "reference": "YOUSPOLEA-0013",
-          "subject": "Access — Planning Cycle",
+          "reference": "YOUTH-SPOR-0013",
+          "subject": "Access — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo request intake record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo request intake record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "request-intake-014",
           "state": "draft",
-          "reference": "YOUSPOLEA-0014",
-          "subject": "Access — Performance Review",
+          "reference": "YOUTH-SPOR-0014",
+          "subject": "Access — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo request intake record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo request intake record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "request-intake-015",
           "state": "draft",
-          "reference": "YOUSPOLEA-0015",
-          "subject": "Access — Final Verification",
+          "reference": "YOUTH-SPOR-0015",
+          "subject": "Access — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo request intake record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo request intake record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -340,152 +340,152 @@
         {
           "id": "operations-queue-001",
           "state": "queued",
-          "reference": "YOUSPOLEA-0001",
-          "subject": "Adjust Inventory — North Region",
+          "reference": "YOUTH-SPOR-0001",
+          "subject": "Adjust Inventory — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo operations queue record for north region; verify evidence and next action before completion."
+          "notes": "Demo operations queue record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "operations-queue-002",
           "state": "queued",
-          "reference": "YOUSPOLEA-0002",
-          "subject": "Adjust Inventory — Enterprise Account",
+          "reference": "YOUTH-SPOR-0002",
+          "subject": "Adjust Inventory — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo operations queue record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo operations queue record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "operations-queue-003",
           "state": "queued",
-          "reference": "YOUSPOLEA-0003",
-          "subject": "Adjust Inventory — Quarterly Cycle",
+          "reference": "YOUTH-SPOR-0003",
+          "subject": "Adjust Inventory — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo operations queue record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo operations queue record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "operations-queue-004",
           "state": "queued",
-          "reference": "YOUSPOLEA-0004",
-          "subject": "Adjust Inventory — Priority Queue",
+          "reference": "YOUTH-SPOR-0004",
+          "subject": "Adjust Inventory — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo operations queue record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo operations queue record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "operations-queue-005",
           "state": "queued",
-          "reference": "YOUSPOLEA-0005",
-          "subject": "Adjust Inventory — Operations Review",
+          "reference": "YOUTH-SPOR-0005",
+          "subject": "Adjust Inventory — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo operations queue record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo operations queue record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "operations-queue-006",
           "state": "queued",
-          "reference": "YOUSPOLEA-0006",
-          "subject": "Adjust Inventory — Customer Request",
+          "reference": "YOUTH-SPOR-0006",
+          "subject": "Adjust Inventory — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo operations queue record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo operations queue record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "operations-queue-007",
           "state": "queued",
-          "reference": "YOUSPOLEA-0007",
-          "subject": "Adjust Inventory — Compliance Check",
+          "reference": "YOUTH-SPOR-0007",
+          "subject": "Adjust Inventory — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo operations queue record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo operations queue record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "operations-queue-008",
           "state": "queued",
-          "reference": "YOUSPOLEA-0008",
-          "subject": "Adjust Inventory — Service Window",
+          "reference": "YOUTH-SPOR-0008",
+          "subject": "Adjust Inventory — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo operations queue record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo operations queue record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "operations-queue-009",
           "state": "queued",
-          "reference": "YOUSPOLEA-0009",
-          "subject": "Adjust Inventory — Quality Sample",
+          "reference": "YOUTH-SPOR-0009",
+          "subject": "Adjust Inventory — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo operations queue record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo operations queue record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "operations-queue-010",
           "state": "queued",
-          "reference": "YOUSPOLEA-0010",
-          "subject": "Adjust Inventory — Management Review",
+          "reference": "YOUTH-SPOR-0010",
+          "subject": "Adjust Inventory — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo operations queue record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo operations queue record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "operations-queue-011",
           "state": "queued",
-          "reference": "YOUSPOLEA-0011",
-          "subject": "Adjust Inventory — Exception Follow-up",
+          "reference": "YOUTH-SPOR-0011",
+          "subject": "Adjust Inventory — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo operations queue record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo operations queue record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "operations-queue-012",
           "state": "queued",
-          "reference": "YOUSPOLEA-0012",
-          "subject": "Adjust Inventory — Evidence Package",
+          "reference": "YOUTH-SPOR-0012",
+          "subject": "Adjust Inventory — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo operations queue record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo operations queue record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "operations-queue-013",
           "state": "queued",
-          "reference": "YOUSPOLEA-0013",
-          "subject": "Adjust Inventory — Planning Cycle",
+          "reference": "YOUTH-SPOR-0013",
+          "subject": "Adjust Inventory — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo operations queue record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo operations queue record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "operations-queue-014",
           "state": "queued",
-          "reference": "YOUSPOLEA-0014",
-          "subject": "Adjust Inventory — Performance Review",
+          "reference": "YOUTH-SPOR-0014",
+          "subject": "Adjust Inventory — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo operations queue record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo operations queue record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "operations-queue-015",
           "state": "queued",
-          "reference": "YOUSPOLEA-0015",
-          "subject": "Adjust Inventory — Final Verification",
+          "reference": "YOUTH-SPOR-0015",
+          "subject": "Adjust Inventory — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo operations queue record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo operations queue record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -583,152 +583,152 @@
         {
           "id": "quality-review-001",
           "state": "pending",
-          "reference": "YOUSPOLEA-0001",
-          "subject": "AI Communication Generator — North Region",
+          "reference": "YOUTH-SPOR-0001",
+          "subject": "AI Communication Generator — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo quality review record for north region; verify evidence and next action before completion."
+          "notes": "Demo quality review record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "quality-review-002",
           "state": "pending",
-          "reference": "YOUSPOLEA-0002",
-          "subject": "AI Communication Generator — Enterprise Account",
+          "reference": "YOUTH-SPOR-0002",
+          "subject": "AI Communication Generator — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo quality review record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo quality review record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "quality-review-003",
           "state": "pending",
-          "reference": "YOUSPOLEA-0003",
-          "subject": "AI Communication Generator — Quarterly Cycle",
+          "reference": "YOUTH-SPOR-0003",
+          "subject": "AI Communication Generator — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo quality review record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo quality review record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "quality-review-004",
           "state": "pending",
-          "reference": "YOUSPOLEA-0004",
-          "subject": "AI Communication Generator — Priority Queue",
+          "reference": "YOUTH-SPOR-0004",
+          "subject": "AI Communication Generator — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo quality review record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo quality review record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "quality-review-005",
           "state": "pending",
-          "reference": "YOUSPOLEA-0005",
-          "subject": "AI Communication Generator — Operations Review",
+          "reference": "YOUTH-SPOR-0005",
+          "subject": "AI Communication Generator — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo quality review record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo quality review record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "quality-review-006",
           "state": "pending",
-          "reference": "YOUSPOLEA-0006",
-          "subject": "AI Communication Generator — Customer Request",
+          "reference": "YOUTH-SPOR-0006",
+          "subject": "AI Communication Generator — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo quality review record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo quality review record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "quality-review-007",
           "state": "pending",
-          "reference": "YOUSPOLEA-0007",
-          "subject": "AI Communication Generator — Compliance Check",
+          "reference": "YOUTH-SPOR-0007",
+          "subject": "AI Communication Generator — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo quality review record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo quality review record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "quality-review-008",
           "state": "pending",
-          "reference": "YOUSPOLEA-0008",
-          "subject": "AI Communication Generator — Service Window",
+          "reference": "YOUTH-SPOR-0008",
+          "subject": "AI Communication Generator — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo quality review record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo quality review record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "quality-review-009",
           "state": "pending",
-          "reference": "YOUSPOLEA-0009",
-          "subject": "AI Communication Generator — Quality Sample",
+          "reference": "YOUTH-SPOR-0009",
+          "subject": "AI Communication Generator — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo quality review record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo quality review record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "quality-review-010",
           "state": "pending",
-          "reference": "YOUSPOLEA-0010",
-          "subject": "AI Communication Generator — Management Review",
+          "reference": "YOUTH-SPOR-0010",
+          "subject": "AI Communication Generator — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo quality review record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo quality review record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "quality-review-011",
           "state": "pending",
-          "reference": "YOUSPOLEA-0011",
-          "subject": "AI Communication Generator — Exception Follow-up",
+          "reference": "YOUTH-SPOR-0011",
+          "subject": "AI Communication Generator — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo quality review record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo quality review record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "quality-review-012",
           "state": "pending",
-          "reference": "YOUSPOLEA-0012",
-          "subject": "AI Communication Generator — Evidence Package",
+          "reference": "YOUTH-SPOR-0012",
+          "subject": "AI Communication Generator — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo quality review record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo quality review record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "quality-review-013",
           "state": "pending",
-          "reference": "YOUSPOLEA-0013",
-          "subject": "AI Communication Generator — Planning Cycle",
+          "reference": "YOUTH-SPOR-0013",
+          "subject": "AI Communication Generator — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo quality review record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo quality review record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "quality-review-014",
           "state": "pending",
-          "reference": "YOUSPOLEA-0014",
-          "subject": "AI Communication Generator — Performance Review",
+          "reference": "YOUTH-SPOR-0014",
+          "subject": "AI Communication Generator — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo quality review record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo quality review record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "quality-review-015",
           "state": "pending",
-          "reference": "YOUSPOLEA-0015",
-          "subject": "AI Communication Generator — Final Verification",
+          "reference": "YOUTH-SPOR-0015",
+          "subject": "AI Communication Generator — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo quality review record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo quality review record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -826,152 +826,152 @@
         {
           "id": "risk-assessment-001",
           "state": "identified",
-          "reference": "YOUSPOLEA-0001",
-          "subject": "AI Game Predictions — North Region",
+          "reference": "YOUTH-SPOR-0001",
+          "subject": "AI Game Predictions — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo risk assessment record for north region; verify evidence and next action before completion."
+          "notes": "Demo risk assessment record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "risk-assessment-002",
           "state": "identified",
-          "reference": "YOUSPOLEA-0002",
-          "subject": "AI Game Predictions — Enterprise Account",
+          "reference": "YOUTH-SPOR-0002",
+          "subject": "AI Game Predictions — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo risk assessment record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo risk assessment record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "risk-assessment-003",
           "state": "identified",
-          "reference": "YOUSPOLEA-0003",
-          "subject": "AI Game Predictions — Quarterly Cycle",
+          "reference": "YOUTH-SPOR-0003",
+          "subject": "AI Game Predictions — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo risk assessment record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo risk assessment record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "risk-assessment-004",
           "state": "identified",
-          "reference": "YOUSPOLEA-0004",
-          "subject": "AI Game Predictions — Priority Queue",
+          "reference": "YOUTH-SPOR-0004",
+          "subject": "AI Game Predictions — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo risk assessment record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo risk assessment record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "risk-assessment-005",
           "state": "identified",
-          "reference": "YOUSPOLEA-0005",
-          "subject": "AI Game Predictions — Operations Review",
+          "reference": "YOUTH-SPOR-0005",
+          "subject": "AI Game Predictions — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo risk assessment record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo risk assessment record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "risk-assessment-006",
           "state": "identified",
-          "reference": "YOUSPOLEA-0006",
-          "subject": "AI Game Predictions — Customer Request",
+          "reference": "YOUTH-SPOR-0006",
+          "subject": "AI Game Predictions — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo risk assessment record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo risk assessment record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "risk-assessment-007",
           "state": "identified",
-          "reference": "YOUSPOLEA-0007",
-          "subject": "AI Game Predictions — Compliance Check",
+          "reference": "YOUTH-SPOR-0007",
+          "subject": "AI Game Predictions — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo risk assessment record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo risk assessment record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "risk-assessment-008",
           "state": "identified",
-          "reference": "YOUSPOLEA-0008",
-          "subject": "AI Game Predictions — Service Window",
+          "reference": "YOUTH-SPOR-0008",
+          "subject": "AI Game Predictions — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo risk assessment record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo risk assessment record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "risk-assessment-009",
           "state": "identified",
-          "reference": "YOUSPOLEA-0009",
-          "subject": "AI Game Predictions — Quality Sample",
+          "reference": "YOUTH-SPOR-0009",
+          "subject": "AI Game Predictions — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo risk assessment record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo risk assessment record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "risk-assessment-010",
           "state": "identified",
-          "reference": "YOUSPOLEA-0010",
-          "subject": "AI Game Predictions — Management Review",
+          "reference": "YOUTH-SPOR-0010",
+          "subject": "AI Game Predictions — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo risk assessment record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo risk assessment record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "risk-assessment-011",
           "state": "identified",
-          "reference": "YOUSPOLEA-0011",
-          "subject": "AI Game Predictions — Exception Follow-up",
+          "reference": "YOUTH-SPOR-0011",
+          "subject": "AI Game Predictions — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo risk assessment record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo risk assessment record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "risk-assessment-012",
           "state": "identified",
-          "reference": "YOUSPOLEA-0012",
-          "subject": "AI Game Predictions — Evidence Package",
+          "reference": "YOUTH-SPOR-0012",
+          "subject": "AI Game Predictions — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo risk assessment record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo risk assessment record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "risk-assessment-013",
           "state": "identified",
-          "reference": "YOUSPOLEA-0013",
-          "subject": "AI Game Predictions — Planning Cycle",
+          "reference": "YOUTH-SPOR-0013",
+          "subject": "AI Game Predictions — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo risk assessment record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo risk assessment record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "risk-assessment-014",
           "state": "identified",
-          "reference": "YOUSPOLEA-0014",
-          "subject": "AI Game Predictions — Performance Review",
+          "reference": "YOUTH-SPOR-0014",
+          "subject": "AI Game Predictions — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo risk assessment record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo risk assessment record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "risk-assessment-015",
           "state": "identified",
-          "reference": "YOUSPOLEA-0015",
-          "subject": "AI Game Predictions — Final Verification",
+          "reference": "YOUTH-SPOR-0015",
+          "subject": "AI Game Predictions — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo risk assessment record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo risk assessment record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1068,152 +1068,152 @@
         {
           "id": "evidence-management-001",
           "state": "requested",
-          "reference": "YOUSPOLEA-0001",
-          "subject": "AI Injury Risk — North Region",
+          "reference": "YOUTH-SPOR-0001",
+          "subject": "AI Injury Risk — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo evidence management record for north region; verify evidence and next action before completion."
+          "notes": "Demo evidence management record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "evidence-management-002",
           "state": "requested",
-          "reference": "YOUSPOLEA-0002",
-          "subject": "AI Injury Risk — Enterprise Account",
+          "reference": "YOUTH-SPOR-0002",
+          "subject": "AI Injury Risk — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo evidence management record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo evidence management record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "evidence-management-003",
           "state": "requested",
-          "reference": "YOUSPOLEA-0003",
-          "subject": "AI Injury Risk — Quarterly Cycle",
+          "reference": "YOUTH-SPOR-0003",
+          "subject": "AI Injury Risk — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo evidence management record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo evidence management record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "evidence-management-004",
           "state": "requested",
-          "reference": "YOUSPOLEA-0004",
-          "subject": "AI Injury Risk — Priority Queue",
+          "reference": "YOUTH-SPOR-0004",
+          "subject": "AI Injury Risk — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo evidence management record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo evidence management record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "evidence-management-005",
           "state": "requested",
-          "reference": "YOUSPOLEA-0005",
-          "subject": "AI Injury Risk — Operations Review",
+          "reference": "YOUTH-SPOR-0005",
+          "subject": "AI Injury Risk — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo evidence management record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo evidence management record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "evidence-management-006",
           "state": "requested",
-          "reference": "YOUSPOLEA-0006",
-          "subject": "AI Injury Risk — Customer Request",
+          "reference": "YOUTH-SPOR-0006",
+          "subject": "AI Injury Risk — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo evidence management record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo evidence management record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "evidence-management-007",
           "state": "requested",
-          "reference": "YOUSPOLEA-0007",
-          "subject": "AI Injury Risk — Compliance Check",
+          "reference": "YOUTH-SPOR-0007",
+          "subject": "AI Injury Risk — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo evidence management record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo evidence management record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "evidence-management-008",
           "state": "requested",
-          "reference": "YOUSPOLEA-0008",
-          "subject": "AI Injury Risk — Service Window",
+          "reference": "YOUTH-SPOR-0008",
+          "subject": "AI Injury Risk — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo evidence management record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo evidence management record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "evidence-management-009",
           "state": "requested",
-          "reference": "YOUSPOLEA-0009",
-          "subject": "AI Injury Risk — Quality Sample",
+          "reference": "YOUTH-SPOR-0009",
+          "subject": "AI Injury Risk — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo evidence management record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo evidence management record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "evidence-management-010",
           "state": "requested",
-          "reference": "YOUSPOLEA-0010",
-          "subject": "AI Injury Risk — Management Review",
+          "reference": "YOUTH-SPOR-0010",
+          "subject": "AI Injury Risk — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo evidence management record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo evidence management record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "evidence-management-011",
           "state": "requested",
-          "reference": "YOUSPOLEA-0011",
-          "subject": "AI Injury Risk — Exception Follow-up",
+          "reference": "YOUTH-SPOR-0011",
+          "subject": "AI Injury Risk — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo evidence management record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo evidence management record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "evidence-management-012",
           "state": "requested",
-          "reference": "YOUSPOLEA-0012",
-          "subject": "AI Injury Risk — Evidence Package",
+          "reference": "YOUTH-SPOR-0012",
+          "subject": "AI Injury Risk — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo evidence management record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo evidence management record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "evidence-management-013",
           "state": "requested",
-          "reference": "YOUSPOLEA-0013",
-          "subject": "AI Injury Risk — Planning Cycle",
+          "reference": "YOUTH-SPOR-0013",
+          "subject": "AI Injury Risk — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo evidence management record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo evidence management record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "evidence-management-014",
           "state": "requested",
-          "reference": "YOUSPOLEA-0014",
-          "subject": "AI Injury Risk — Performance Review",
+          "reference": "YOUTH-SPOR-0014",
+          "subject": "AI Injury Risk — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo evidence management record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo evidence management record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "evidence-management-015",
           "state": "requested",
-          "reference": "YOUSPOLEA-0015",
-          "subject": "AI Injury Risk — Final Verification",
+          "reference": "YOUTH-SPOR-0015",
+          "subject": "AI Injury Risk — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo evidence management record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo evidence management record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1311,152 +1311,152 @@
         {
           "id": "exception-resolution-001",
           "state": "open",
-          "reference": "YOUSPOLEA-0001",
-          "subject": "AI Injury Risk Modeling From Play Patterns — North Region",
+          "reference": "YOUTH-SPOR-0001",
+          "subject": "AI Injury Risk Modeling From Play Patterns — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo exception resolution record for north region; verify evidence and next action before completion."
+          "notes": "Demo exception resolution record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "exception-resolution-002",
           "state": "open",
-          "reference": "YOUSPOLEA-0002",
-          "subject": "AI Injury Risk Modeling From Play Patterns — Enterprise Account",
+          "reference": "YOUTH-SPOR-0002",
+          "subject": "AI Injury Risk Modeling From Play Patterns — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo exception resolution record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo exception resolution record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "exception-resolution-003",
           "state": "open",
-          "reference": "YOUSPOLEA-0003",
-          "subject": "AI Injury Risk Modeling From Play Patterns — Quarterly Cycle",
+          "reference": "YOUTH-SPOR-0003",
+          "subject": "AI Injury Risk Modeling From Play Patterns — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo exception resolution record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo exception resolution record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "exception-resolution-004",
           "state": "open",
-          "reference": "YOUSPOLEA-0004",
-          "subject": "AI Injury Risk Modeling From Play Patterns — Priority Queue",
+          "reference": "YOUTH-SPOR-0004",
+          "subject": "AI Injury Risk Modeling From Play Patterns — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo exception resolution record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo exception resolution record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "exception-resolution-005",
           "state": "open",
-          "reference": "YOUSPOLEA-0005",
-          "subject": "AI Injury Risk Modeling From Play Patterns — Operations Review",
+          "reference": "YOUTH-SPOR-0005",
+          "subject": "AI Injury Risk Modeling From Play Patterns — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo exception resolution record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo exception resolution record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "exception-resolution-006",
           "state": "open",
-          "reference": "YOUSPOLEA-0006",
-          "subject": "AI Injury Risk Modeling From Play Patterns — Customer Request",
+          "reference": "YOUTH-SPOR-0006",
+          "subject": "AI Injury Risk Modeling From Play Patterns — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo exception resolution record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo exception resolution record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "exception-resolution-007",
           "state": "open",
-          "reference": "YOUSPOLEA-0007",
-          "subject": "AI Injury Risk Modeling From Play Patterns — Compliance Check",
+          "reference": "YOUTH-SPOR-0007",
+          "subject": "AI Injury Risk Modeling From Play Patterns — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo exception resolution record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo exception resolution record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "exception-resolution-008",
           "state": "open",
-          "reference": "YOUSPOLEA-0008",
-          "subject": "AI Injury Risk Modeling From Play Patterns — Service Window",
+          "reference": "YOUTH-SPOR-0008",
+          "subject": "AI Injury Risk Modeling From Play Patterns — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo exception resolution record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo exception resolution record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "exception-resolution-009",
           "state": "open",
-          "reference": "YOUSPOLEA-0009",
-          "subject": "AI Injury Risk Modeling From Play Patterns — Quality Sample",
+          "reference": "YOUTH-SPOR-0009",
+          "subject": "AI Injury Risk Modeling From Play Patterns — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo exception resolution record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo exception resolution record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "exception-resolution-010",
           "state": "open",
-          "reference": "YOUSPOLEA-0010",
-          "subject": "AI Injury Risk Modeling From Play Patterns — Management Review",
+          "reference": "YOUTH-SPOR-0010",
+          "subject": "AI Injury Risk Modeling From Play Patterns — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo exception resolution record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo exception resolution record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "exception-resolution-011",
           "state": "open",
-          "reference": "YOUSPOLEA-0011",
-          "subject": "AI Injury Risk Modeling From Play Patterns — Exception Follow-up",
+          "reference": "YOUTH-SPOR-0011",
+          "subject": "AI Injury Risk Modeling From Play Patterns — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo exception resolution record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo exception resolution record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "exception-resolution-012",
           "state": "open",
-          "reference": "YOUSPOLEA-0012",
-          "subject": "AI Injury Risk Modeling From Play Patterns — Evidence Package",
+          "reference": "YOUTH-SPOR-0012",
+          "subject": "AI Injury Risk Modeling From Play Patterns — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo exception resolution record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo exception resolution record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "exception-resolution-013",
           "state": "open",
-          "reference": "YOUSPOLEA-0013",
-          "subject": "AI Injury Risk Modeling From Play Patterns — Planning Cycle",
+          "reference": "YOUTH-SPOR-0013",
+          "subject": "AI Injury Risk Modeling From Play Patterns — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo exception resolution record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo exception resolution record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "exception-resolution-014",
           "state": "open",
-          "reference": "YOUSPOLEA-0014",
-          "subject": "AI Injury Risk Modeling From Play Patterns — Performance Review",
+          "reference": "YOUTH-SPOR-0014",
+          "subject": "AI Injury Risk Modeling From Play Patterns — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo exception resolution record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo exception resolution record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "exception-resolution-015",
           "state": "open",
-          "reference": "YOUSPOLEA-0015",
-          "subject": "AI Injury Risk Modeling From Play Patterns — Final Verification",
+          "reference": "YOUTH-SPOR-0015",
+          "subject": "AI Injury Risk Modeling From Play Patterns — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo exception resolution record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo exception resolution record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1554,152 +1554,152 @@
         {
           "id": "approval-control-001",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0001",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — North Region",
+          "reference": "YOUTH-SPOR-0001",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo approval control record for north region; verify evidence and next action before completion."
+          "notes": "Demo approval control record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "approval-control-002",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0002",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Enterprise Account",
+          "reference": "YOUTH-SPOR-0002",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo approval control record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo approval control record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "approval-control-003",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0003",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Quarterly Cycle",
+          "reference": "YOUTH-SPOR-0003",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo approval control record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo approval control record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "approval-control-004",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0004",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Priority Queue",
+          "reference": "YOUTH-SPOR-0004",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo approval control record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo approval control record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "approval-control-005",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0005",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Operations Review",
+          "reference": "YOUTH-SPOR-0005",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo approval control record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo approval control record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "approval-control-006",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0006",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Customer Request",
+          "reference": "YOUTH-SPOR-0006",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo approval control record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo approval control record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "approval-control-007",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0007",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Compliance Check",
+          "reference": "YOUTH-SPOR-0007",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo approval control record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo approval control record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "approval-control-008",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0008",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Service Window",
+          "reference": "YOUTH-SPOR-0008",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo approval control record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo approval control record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "approval-control-009",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0009",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Quality Sample",
+          "reference": "YOUTH-SPOR-0009",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo approval control record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo approval control record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "approval-control-010",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0010",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Management Review",
+          "reference": "YOUTH-SPOR-0010",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo approval control record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo approval control record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "approval-control-011",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0011",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Exception Follow-up",
+          "reference": "YOUTH-SPOR-0011",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo approval control record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo approval control record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "approval-control-012",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0012",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Evidence Package",
+          "reference": "YOUTH-SPOR-0012",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo approval control record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo approval control record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "approval-control-013",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0013",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Planning Cycle",
+          "reference": "YOUTH-SPOR-0013",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo approval control record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo approval control record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "approval-control-014",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0014",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Performance Review",
+          "reference": "YOUTH-SPOR-0014",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo approval control record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo approval control record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "approval-control-015",
           "state": "prepared",
-          "reference": "YOUSPOLEA-0015",
-          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Final Verification",
+          "reference": "YOUTH-SPOR-0015",
+          "subject": "AI Injury Risk Modeling From Play Patterns Gap AI — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo approval control record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo approval control record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1797,152 +1797,152 @@
         {
           "id": "performance-reporting-001",
           "state": "requested",
-          "reference": "YOUSPOLEA-0001",
-          "subject": "AI Player Development — North Region",
+          "reference": "YOUTH-SPOR-0001",
+          "subject": "AI Player Development — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo performance reporting record for north region; verify evidence and next action before completion."
+          "notes": "Demo performance reporting record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "performance-reporting-002",
           "state": "requested",
-          "reference": "YOUSPOLEA-0002",
-          "subject": "AI Player Development — Enterprise Account",
+          "reference": "YOUTH-SPOR-0002",
+          "subject": "AI Player Development — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo performance reporting record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo performance reporting record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "performance-reporting-003",
           "state": "requested",
-          "reference": "YOUSPOLEA-0003",
-          "subject": "AI Player Development — Quarterly Cycle",
+          "reference": "YOUTH-SPOR-0003",
+          "subject": "AI Player Development — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo performance reporting record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo performance reporting record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "performance-reporting-004",
           "state": "requested",
-          "reference": "YOUSPOLEA-0004",
-          "subject": "AI Player Development — Priority Queue",
+          "reference": "YOUTH-SPOR-0004",
+          "subject": "AI Player Development — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo performance reporting record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo performance reporting record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "performance-reporting-005",
           "state": "requested",
-          "reference": "YOUSPOLEA-0005",
-          "subject": "AI Player Development — Operations Review",
+          "reference": "YOUTH-SPOR-0005",
+          "subject": "AI Player Development — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo performance reporting record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo performance reporting record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "performance-reporting-006",
           "state": "requested",
-          "reference": "YOUSPOLEA-0006",
-          "subject": "AI Player Development — Customer Request",
+          "reference": "YOUTH-SPOR-0006",
+          "subject": "AI Player Development — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo performance reporting record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo performance reporting record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "performance-reporting-007",
           "state": "requested",
-          "reference": "YOUSPOLEA-0007",
-          "subject": "AI Player Development — Compliance Check",
+          "reference": "YOUTH-SPOR-0007",
+          "subject": "AI Player Development — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo performance reporting record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo performance reporting record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "performance-reporting-008",
           "state": "requested",
-          "reference": "YOUSPOLEA-0008",
-          "subject": "AI Player Development — Service Window",
+          "reference": "YOUTH-SPOR-0008",
+          "subject": "AI Player Development — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo performance reporting record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo performance reporting record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "performance-reporting-009",
           "state": "requested",
-          "reference": "YOUSPOLEA-0009",
-          "subject": "AI Player Development — Quality Sample",
+          "reference": "YOUTH-SPOR-0009",
+          "subject": "AI Player Development — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo performance reporting record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo performance reporting record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "performance-reporting-010",
           "state": "requested",
-          "reference": "YOUSPOLEA-0010",
-          "subject": "AI Player Development — Management Review",
+          "reference": "YOUTH-SPOR-0010",
+          "subject": "AI Player Development — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo performance reporting record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo performance reporting record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "performance-reporting-011",
           "state": "requested",
-          "reference": "YOUSPOLEA-0011",
-          "subject": "AI Player Development — Exception Follow-up",
+          "reference": "YOUTH-SPOR-0011",
+          "subject": "AI Player Development — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo performance reporting record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo performance reporting record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "performance-reporting-012",
           "state": "requested",
-          "reference": "YOUSPOLEA-0012",
-          "subject": "AI Player Development — Evidence Package",
+          "reference": "YOUTH-SPOR-0012",
+          "subject": "AI Player Development — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo performance reporting record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo performance reporting record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "performance-reporting-013",
           "state": "requested",
-          "reference": "YOUSPOLEA-0013",
-          "subject": "AI Player Development — Planning Cycle",
+          "reference": "YOUTH-SPOR-0013",
+          "subject": "AI Player Development — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo performance reporting record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo performance reporting record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "performance-reporting-014",
           "state": "requested",
-          "reference": "YOUSPOLEA-0014",
-          "subject": "AI Player Development — Performance Review",
+          "reference": "YOUTH-SPOR-0014",
+          "subject": "AI Player Development — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo performance reporting record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo performance reporting record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "performance-reporting-015",
           "state": "requested",
-          "reference": "YOUSPOLEA-0015",
-          "subject": "AI Player Development — Final Verification",
+          "reference": "YOUTH-SPOR-0015",
+          "subject": "AI Player Development — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo performance reporting record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo performance reporting record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     }

@@ -144,9 +144,11 @@
     "canonicalKey": "ai from injury modeling pattern play risk",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/Batch09/AiInjuryRiskModelingFromPlayPatternsGapAi",
       "/ai-injury-risk-modeling-from-play-patterns"
     ],
     "sourceProjects": [
@@ -156,6 +158,13 @@
       "retail-commerce-consumer/youth-sports-league-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "frontend/src/pages/Batch09/AiInjuryRiskModelingFromPlayPatternsGapAi.jsx:1",
+        "route": "/Batch09/AiInjuryRiskModelingFromPlayPatternsGapAi",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AIYouthSportsLeagueManager",
@@ -296,6 +305,32 @@
     ]
   },
   {
+    "name": "AI Sponsor Donor Matchmaking",
+    "canonicalKey": "ai donor matchmaking sponsor",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/Batch09/AiSponsordonorMatchmakingGapAi"
+    ],
+    "sourceProjects": [
+      "AIYouthSportsLeagueManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "frontend/src/pages/Batch09/AiSponsordonorMatchmakingGapAi.jsx:1",
+        "route": "/Batch09/AiSponsordonorMatchmakingGapAi",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
     "name": "AI Sponsordonor Matchmaking",
     "canonicalKey": "ai matchmaking sponsordonor",
     "aliases": [],
@@ -352,9 +387,11 @@
     "canonicalKey": "ai development scoring talent trajectory",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/Batch09/AiTalentDevelopmentTrajectoryScoringGapAi",
       "/ai-talent-development-trajectory-scoring"
     ],
     "sourceProjects": [
@@ -364,6 +401,13 @@
       "retail-commerce-consumer/youth-sports-league-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "frontend/src/pages/Batch09/AiTalentDevelopmentTrajectoryScoringGapAi.jsx:1",
+        "route": "/Batch09/AiTalentDevelopmentTrajectoryScoringGapAi",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AIYouthSportsLeagueManager",
@@ -421,6 +465,32 @@
         "sourceProject": "AIYouthSportsLeagueManager",
         "path": "frontend/src/pages/AITeamBalancing.js",
         "route": "/AITeamBalancing",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "AI Telemetry",
+    "canonicalKey": "ai telemetry",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/dashboard/integrations?tool=ai-telemetry"
+    ],
+    "sourceProjects": [
+      "repairShop"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/integrations/page.tsx:1",
+        "route": "/dashboard/integrations?tool=ai-telemetry",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -818,6 +888,7 @@
     "canonicalKey": "communication generator",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
@@ -832,6 +903,13 @@
       "retail-commerce-consumer/youth-sports-league-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "frontend/src/pages/AICommunicationGenerator.js:1",
+        "route": "/ai/communication-generator",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AIYouthSportsLeagueManager",
@@ -1162,6 +1240,58 @@
         "sourceProject": "photoapp-eakarsu",
         "path": "app/assets/javascripts/credit_card_form.js",
         "route": "/assets/javascripts/credit_card_form",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Customer Service",
+    "canonicalKey": "customer service",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/dashboard/ai?tool=customer-service"
+    ],
+    "sourceProjects": [
+      "repairShop"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/ai/page.tsx:1",
+        "route": "/dashboard/ai?tool=customer-service",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Diagnostic",
+    "canonicalKey": "diagnostic",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/dashboard/ai?tool=diagnostic"
+    ],
+    "sourceProjects": [
+      "repairShop"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/ai/page.tsx:1",
+        "route": "/dashboard/ai?tool=diagnostic",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -2035,6 +2165,7 @@
     "canonicalKey": "injury risk",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
@@ -2043,20 +2174,18 @@
       "/injury-risk"
     ],
     "sourceProjects": [
-      "AIFitnessCoach",
       "AIYouthSportsLeagueManager"
     ],
     "consolidatedFromApps": [
-      "retail-commerce-consumer/pet-health-monitor",
       "retail-commerce-consumer/youth-sports-league-manager"
     ],
     "evidence": [
       {
-        "kind": "api",
-        "sourceProject": "AIFitnessCoach",
-        "path": "server/routes/aiNew.js:144",
-        "route": "/injury-risk",
-        "originApp": "retail-commerce-consumer/pet-health-monitor"
+        "kind": "ai-page",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "frontend/src/pages/AIInjuryRisk.js:1",
+        "route": "/ai/injury-risk",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       },
       {
         "kind": "api",
@@ -2977,6 +3106,7 @@
     "canonicalKey": "postgame summary",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
@@ -2991,6 +3121,13 @@
       "retail-commerce-consumer/youth-sports-league-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "frontend/src/pages/AIPostgameSummary.js:1",
+        "route": "/ai/postgame-summary",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AIYouthSportsLeagueManager",
@@ -3093,6 +3230,32 @@
     ]
   },
   {
+    "name": "Predictive Injury Risk Based On Play Patterns",
+    "canonicalKey": "based injury on pattern play predictive risk",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/Batch09/PredictiveInjuryRiskBasedOnPlayPatternsCfs"
+    ],
+    "sourceProjects": [
+      "AIYouthSportsLeagueManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "frontend/src/pages/Batch09/PredictiveInjuryRiskBasedOnPlayPatternsCfs.jsx:1",
+        "route": "/Batch09/PredictiveInjuryRiskBasedOnPlayPatternsCfs",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
     "name": "Predictive Injury Risk Based On Play Patterns Cfs",
     "canonicalKey": "based cfs injury on pattern play predictive risk",
     "aliases": [],
@@ -3114,6 +3277,48 @@
         "sourceProject": "AIYouthSportsLeagueManager",
         "path": "frontend/src/pages/Batch09/PredictiveInjuryRiskBasedOnPlayPatternsCfs.jsx",
         "route": "/Batch09/PredictiveInjuryRiskBasedOnPlayPatternsCfs",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Predictive Maintenance",
+    "canonicalKey": "maintenance predictive",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "page"
+    ],
+    "routes": [
+      "/dashboard/ai/predictive-maintenance",
+      "/dashboard/ai?tool=predictive-maintenance"
+    ],
+    "sourceProjects": [
+      "repairShop"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/ai/page.tsx:1",
+        "route": "/dashboard/ai?tool=predictive-maintenance",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/ai/predictive-maintenance/page.tsx:1",
+        "route": "/dashboard/ai/predictive-maintenance",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/ai/predictive-maintenance/page.tsx",
+        "route": "/dashboard/ai/predictive-maintenance",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -3192,6 +3397,50 @@
         "sourceProject": "AIYouthSportsLeagueManager",
         "path": "backend/src/routes/extensions.js:326",
         "route": "/ltad/progression",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Quotes",
+    "canonicalKey": "quote",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "page"
+    ],
+    "routes": [
+      "/Quotes",
+      "/dashboard/ai?tool=quote",
+      "/dashboard/quotes"
+    ],
+    "sourceProjects": [
+      "pestControl",
+      "repairShop"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pestControl",
+        "path": "frontend/src/pages/Quotes.jsx",
+        "route": "/Quotes",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/ai/page.tsx:1",
+        "route": "/dashboard/ai?tool=quote",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/quotes/page.tsx",
+        "route": "/dashboard/quotes",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -3609,6 +3858,32 @@
     ]
   },
   {
+    "name": "Repair Guide",
+    "canonicalKey": "guide repair",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/dashboard/ai?tool=repair-guide"
+    ],
+    "sourceProjects": [
+      "repairShop"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/ai/page.tsx:1",
+        "route": "/dashboard/ai?tool=repair-guide",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
     "name": "Repair Sla Monitor",
     "canonicalKey": "monitor repair sla",
     "aliases": [],
@@ -3821,6 +4096,7 @@
     "canonicalKey": "optimizer schedule",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
@@ -3829,27 +4105,18 @@
       "/schedule-optimizer"
     ],
     "sourceProjects": [
-      "AIYouthSportsLeagueManager",
-      "Boulevard"
+      "AIYouthSportsLeagueManager"
     ],
     "consolidatedFromApps": [
-      "retail-commerce-consumer/laundry-services",
       "retail-commerce-consumer/youth-sports-league-manager"
     ],
     "evidence": [
       {
-        "kind": "api",
-        "sourceProject": "Boulevard",
-        "path": "server/src/routes/ai.ts:338",
-        "route": "/schedule-optimizer",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "Boulevard",
-        "path": "src/pages/AITools.tsx:72",
+        "kind": "ai-page",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "frontend/src/pages/AIScheduleOptimizer.js:1",
         "route": "/ai/schedule-optimizer",
-        "originApp": "retail-commerce-consumer/laundry-services"
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       },
       {
         "kind": "api",
@@ -4324,6 +4591,68 @@
         "sourceProject": "AIYouthSportsLeagueManager",
         "path": "frontend/src/pages/Standings.js",
         "route": "/Standings",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Status Message",
+    "canonicalKey": "message status",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/dashboard/tickets/[id]"
+    ],
+    "sourceProjects": [
+      "repairShop"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/tickets/[id]/page.tsx:1",
+        "route": "/dashboard/tickets/[id]",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Summary",
+    "canonicalKey": "summary",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/dashboard/integrations?tool=summary",
+      "/fundraising/campaigns/:id/summary"
+    ],
+    "sourceProjects": [
+      "AIYouthSportsLeagueManager",
+      "repairShop"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "backend/src/routes/extensions.js:211",
+        "route": "/fundraising/campaigns/:id/summary",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/integrations/page.tsx:1",
+        "route": "/dashboard/integrations?tool=summary",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -4970,6 +5299,32 @@
         "sourceProject": "AIYouthSportsLeagueManager",
         "path": "backend/src/routes/customFeatures.js:39",
         "route": "/volunteer-match",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Warranty",
+    "canonicalKey": "warranty",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/dashboard/ai?tool=warranty"
+    ],
+    "sourceProjects": [
+      "repairShop"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/ai/page.tsx:1",
+        "route": "/dashboard/ai?tool=warranty",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]

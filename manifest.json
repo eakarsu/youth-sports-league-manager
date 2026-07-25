@@ -11,12 +11,12 @@
     "photoapp-eakarsu",
     "repairShop"
   ],
-  "featureCount": 151,
-  "candidateFeatureCount": 261,
-  "eliminatedSimilarFeatures": 110,
-  "evidenceCount": 288,
-  "aiPageCount": 0,
-  "sourceAIPageCount": 0,
+  "featureCount": 162,
+  "candidateFeatureCount": 269,
+  "eliminatedSimilarFeatures": 107,
+  "evidenceCount": 307,
+  "aiPageCount": 18,
+  "sourceAIPageCount": 18,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
   "database": "database.sqlite",
@@ -25,6 +25,6 @@
     "seededTables": 0,
     "seededRows": 0
   },
-  "visibleFeatureCount": 67,
-  "featureVisibilityMode": "source-backed-fallback"
+  "visibleFeatureCount": 17,
+  "featureVisibilityMode": "seeded-or-ai"
 }
