@@ -1,5 +1,67 @@
 [
   {
+    "name": "Access",
+    "canonicalKey": "access",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:claimId/access",
+      "/orders/:orderId/access"
+    ],
+    "sourceProjects": [
+      "laundryServices",
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/laundry-services",
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/damageClaims.js:165",
+        "route": "/:claimId/access",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/evidence.js:57",
+        "route": "/orders/:orderId/access",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Adjust Inventory",
+    "canonicalKey": "adjust inventory",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/adjust-inventory"
+    ],
+    "sourceProjects": [
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/products.js:161",
+        "route": "/:id/adjust-inventory",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
     "name": "AI Communication Generator",
     "canonicalKey": "ai communication generator",
     "aliases": [],
@@ -105,7 +167,7 @@
   },
   {
     "name": "AI Injury Risk Modeling From Play Patterns Gap AI",
-    "canonicalKey": "ai from gap injury modeling patterns play risk",
+    "canonicalKey": "ai from gap injury modeling pattern play risk",
     "aliases": [],
     "kinds": [
       "page"
@@ -364,32 +426,6 @@
     ]
   },
   {
-    "name": "Adjust Inventory",
-    "canonicalKey": "adjust inventory",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/:id/adjust-inventory"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/products.js:161",
-        "route": "/:id/adjust-inventory",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
     "name": "Application",
     "canonicalKey": "application",
     "aliases": [
@@ -515,28 +551,55 @@
     ]
   },
   {
-    "name": "Auto Complete Report",
-    "canonicalKey": "auto complete report",
+    "name": "Attempts",
+    "canonicalKey": "attempt",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/auto-complete-report"
+      "/outbox/:id/attempts"
     ],
     "sourceProjects": [
-      "pestControl"
+      "AITattooBodyArtStudioManager",
+      "AIYouthSportsLeagueManager",
+      "AiECommerceAgent",
+      "AiRecipeMealPlanner"
     ],
     "consolidatedFromApps": [
+      "retail-commerce-consumer/personal-stylist",
+      "retail-commerce-consumer/recipe-meal-planner",
+      "retail-commerce-consumer/tattoo-body-art-studio-manager",
       "retail-commerce-consumer/youth-sports-league-manager"
     ],
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/ai.js:568",
-        "route": "/auto-complete-report",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "server/governance/routerFactory.js:392",
+        "route": "/outbox/:id/attempts",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "backend/governance/routerFactory.js:392",
+        "route": "/outbox/:id/attempts",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiECommerceAgent",
+        "path": "backend/governance/routerFactory.js:392",
+        "route": "/outbox/:id/attempts",
+        "originApp": "retail-commerce-consumer/personal-stylist"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiRecipeMealPlanner",
+        "path": "backend/governance/routerFactory.js:392",
+        "route": "/outbox/:id/attempts",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
       }
     ]
   },
@@ -573,7 +636,7 @@
       {
         "kind": "api",
         "sourceProject": "AIBakeryProductionManager",
-        "path": "backend/server.js:335",
+        "path": "backend/server.js:336",
         "route": "/api/inventory/auto-order",
         "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
       }
@@ -634,74 +697,6 @@
         "sourceProject": "AIYouthSportsLeagueManager",
         "path": "backend/src/routes/extensions.js:261",
         "route": "/tournaments/:id/brackets",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Chemical Inventory",
-    "canonicalKey": "chemical inventory",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/chemical-inventory"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/customViews.js:262",
-        "route": "/chemical-inventory",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/customViews.js:295",
-        "route": "/chemical-inventory",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Chemical Safety Checker",
-    "canonicalKey": "checker chemical safety",
-    "aliases": [],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/chemical-safety-checker",
-      "/gap/chemical-safety-checker"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/ai.js:638",
-        "route": "/chemical-safety-checker",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:121",
-        "route": "/gap/chemical-safety-checker",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -887,122 +882,8 @@
     ]
   },
   {
-    "name": "Complete",
-    "canonicalKey": "complete",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/:id/complete",
-      "/complete",
-      "/follow-ups/:followUpId/complete",
-      "/route/:routeId/complete",
-      "/transfers/:id/complete"
-    ],
-    "sourceProjects": [
-      "AIFoodBankPantryManager",
-      "AIPawnShopSecondhandDealer",
-      "AISalonSpaBookingOptimizer",
-      "laundryServices",
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
-      "retail-commerce-consumer/food-bank-pantry-manager",
-      "retail-commerce-consumer/laundry-services",
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AISalonSpaBookingOptimizer",
-        "path": "server/routes/checkin.js:70",
-        "route": "/:id/complete",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "laundryServices",
-        "path": "backend/src/routes/driverMobile.js:176",
-        "route": "/route/:routeId/complete",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "laundryServices",
-        "path": "backend/src/routes/machines.js:211",
-        "route": "/:id/complete",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/inspections.js:160",
-        "route": "/:id/complete",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/leads.js:220",
-        "route": "/follow-ups/:followUpId/complete",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/routes.js:197",
-        "route": "/:id/complete",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/serviceOrders.js:202",
-        "route": "/:id/complete",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPawnShopSecondhandDealer",
-        "path": "server/routes/auctions.js:193",
-        "route": "/:id/complete",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPawnShopSecondhandDealer",
-        "path": "server/routes/extensions.js:214",
-        "route": "/transfers/:id/complete",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPawnShopSecondhandDealer",
-        "path": "server/routes/layaway.js:188",
-        "route": "/:id/complete",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIFoodBankPantryManager",
-        "path": "backend/routes/training.js:71",
-        "route": "/complete",
-        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIFoodBankPantryManager",
-        "path": "backend/routes/volunteerTraining.js:19",
-        "route": "/complete",
-        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
-      }
-    ]
-  },
-  {
     "name": "Confirmation Instructions Html",
-    "canonicalKey": "confirmation html instructions",
+    "canonicalKey": "confirmation html instruction",
     "aliases": [],
     "kinds": [
       "page"
@@ -1022,6 +903,213 @@
         "sourceProject": "photoapp-eakarsu",
         "path": "app/views/devise/mailer/confirmation_instructions.html.erb",
         "route": "/views/devise/mailer/confirmation_instructions.html",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Connector Failures",
+    "canonicalKey": "connector failure",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/cases/:id/connector-failures",
+      "/connector-failures"
+    ],
+    "sourceProjects": [
+      "AIFashionDesigner",
+      "AIMarketplaceBuilderPlatform",
+      "AIPhotographyBusinessManager",
+      "AIPressureWashingExteriorCleaning",
+      "AISalonSpaBookingOptimizer",
+      "AITattooBodyArtStudioManager",
+      "AIYouthSportsLeagueManager",
+      "AiECommerceAgent",
+      "AiRecipeMealPlanner"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/cemetery-memorial-park-manager",
+      "retail-commerce-consumer/commercial-cleaning-operations",
+      "retail-commerce-consumer/laundry-services",
+      "retail-commerce-consumer/marketplace-builder-platform",
+      "retail-commerce-consumer/personal-stylist",
+      "retail-commerce-consumer/pricing-optimizer",
+      "retail-commerce-consumer/recipe-meal-planner",
+      "retail-commerce-consumer/tattoo-body-art-studio-manager",
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPhotographyBusinessManager",
+        "path": "backend/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPhotographyBusinessManager",
+        "path": "backend/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "server/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "server/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISalonSpaBookingOptimizer",
+        "path": "server/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISalonSpaBookingOptimizer",
+        "path": "server/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "server/governance/routerFactory.js:523",
+        "route": "/connector-failures",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "server/governance/routerFactory.js:542",
+        "route": "/cases/:id/connector-failures",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "backend/governance/routerFactory.js:523",
+        "route": "/connector-failures",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "backend/governance/routerFactory.js:542",
+        "route": "/cases/:id/connector-failures",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMarketplaceBuilderPlatform",
+        "path": "server/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMarketplaceBuilderPlatform",
+        "path": "server/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiECommerceAgent",
+        "path": "backend/governance/routerFactory.js:523",
+        "route": "/connector-failures",
+        "originApp": "retail-commerce-consumer/personal-stylist"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiECommerceAgent",
+        "path": "backend/governance/routerFactory.js:542",
+        "route": "/cases/:id/connector-failures",
+        "originApp": "retail-commerce-consumer/personal-stylist"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFashionDesigner",
+        "path": "backend/governance/routerFactory.js:170",
+        "route": "/connector-failures",
+        "originApp": "retail-commerce-consumer/pricing-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiRecipeMealPlanner",
+        "path": "backend/governance/routerFactory.js:523",
+        "route": "/connector-failures",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiRecipeMealPlanner",
+        "path": "backend/governance/routerFactory.js:542",
+        "route": "/cases/:id/connector-failures",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
+      }
+    ]
+  },
+  {
+    "name": "Connector Id",
+    "canonicalKey": "connector id",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/webhooks/signature/:connectorId"
+    ],
+    "sourceProjects": [
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/evidence.js:34",
+        "route": "/webhooks/signature/:connectorId",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Connectors",
+    "canonicalKey": "connector",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/admin/connectors"
+    ],
+    "sourceProjects": [
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/evidence.js:125",
+        "route": "/admin/connectors",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -1079,16 +1167,14 @@
     ]
   },
   {
-    "name": "Customer Churn Predictor",
-    "canonicalKey": "churn customer predictor",
+    "name": "Dispositions",
+    "canonicalKey": "disposition",
     "aliases": [],
     "kinds": [
-      "api",
-      "page"
+      "api"
     ],
     "routes": [
-      "/customer-churn-predictor",
-      "/gap/customer-churn-predictor"
+      "/documents/:documentId/dispositions"
     ],
     "sourceProjects": [
       "pestControl"
@@ -1100,41 +1186,8 @@
       {
         "kind": "api",
         "sourceProject": "pestControl",
-        "path": "backend/src/routes/ai.js:708",
-        "route": "/customer-churn-predictor",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:122",
-        "route": "/gap/customer-churn-predictor",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Customer Portal",
-    "canonicalKey": "customer portal",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/customer-portal"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:129",
-        "route": "/gap/customer-portal",
+        "path": "backend/src/routes/evidence.js:108",
+        "route": "/documents/:documentId/dispositions",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -1218,28 +1271,146 @@
     ]
   },
   {
-    "name": "Equipment Maintenance Scheduler",
-    "canonicalKey": "equipment maintenance scheduler",
-    "aliases": [],
+    "name": "Evidence",
+    "canonicalKey": "evidence",
+    "aliases": [
+      "Evidence Workspace"
+    ],
     "kinds": [
-      "api"
+      "api",
+      "page"
     ],
     "routes": [
-      "/equipment-maintenance-scheduler"
+      "/:claimId/evidence",
+      "/EvidenceWorkspace",
+      "/cases/:id/evidence",
+      "/evidence",
+      "/runs/:id/evidence"
     ],
     "sourceProjects": [
+      "AICommercialCleaningOperations",
+      "AIDaycareOperationsPlatform",
+      "AIFashionDesigner",
+      "AIMarketplaceBuilderPlatform",
+      "AIPhotographyBusinessManager",
+      "AIPressureWashingExteriorCleaning",
+      "AISalonSpaBookingOptimizer",
+      "AITattooBodyArtStudioManager",
+      "AIYouthSportsLeagueManager",
+      "AiECommerceAgent",
+      "AiRecipeMealPlanner",
+      "laundryServices",
       "pestControl"
     ],
     "consolidatedFromApps": [
+      "retail-commerce-consumer/cemetery-memorial-park-manager",
+      "retail-commerce-consumer/commercial-cleaning-operations",
+      "retail-commerce-consumer/laundry-services",
+      "retail-commerce-consumer/marketplace-builder-platform",
+      "retail-commerce-consumer/personal-stylist",
+      "retail-commerce-consumer/pricing-optimizer",
+      "retail-commerce-consumer/recipe-meal-planner",
+      "retail-commerce-consumer/tattoo-body-art-studio-manager",
       "retail-commerce-consumer/youth-sports-league-manager"
     ],
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/ai.js:667",
-        "route": "/equipment-maintenance-scheduler",
+        "sourceProject": "AIPhotographyBusinessManager",
+        "path": "backend/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AICommercialCleaningOperations",
+        "path": "backend/routes/serviceWorkflow.js:26",
+        "route": "/runs/:id/evidence",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDaycareOperationsPlatform",
+        "path": "server/routes/governedWorkflow.js:87",
+        "route": "/cases/:id/evidence",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "server/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISalonSpaBookingOptimizer",
+        "path": "server/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/damageClaims.js:173",
+        "route": "/:claimId/evidence",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "server/governance/routerFactory.js:171",
+        "route": "/cases/:id/evidence",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "backend/governance/routerFactory.js:171",
+        "route": "/cases/:id/evidence",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pestControl",
+        "path": "frontend/src/App.jsx:20",
+        "route": "/evidence",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pestControl",
+        "path": "frontend/src/pages/EvidenceWorkspace.jsx",
+        "route": "/EvidenceWorkspace",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMarketplaceBuilderPlatform",
+        "path": "server/governance/routerFactory.js:153",
+        "route": "/cases/:id/evidence",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiECommerceAgent",
+        "path": "backend/governance/routerFactory.js:171",
+        "route": "/cases/:id/evidence",
+        "originApp": "retail-commerce-consumer/personal-stylist"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFashionDesigner",
+        "path": "backend/governance/routerFactory.js:95",
+        "route": "/cases/:id/evidence",
+        "originApp": "retail-commerce-consumer/pricing-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiRecipeMealPlanner",
+        "path": "backend/governance/routerFactory.js:171",
+        "route": "/cases/:id/evidence",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
       }
     ]
   },
@@ -1444,6 +1615,42 @@
     ]
   },
   {
+    "name": "File",
+    "canonicalKey": "file",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:claimId/file",
+      "/documents/:documentId/file"
+    ],
+    "sourceProjects": [
+      "laundryServices",
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/laundry-services",
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/damageClaims.js:197",
+        "route": "/:claimId/file",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/evidence.js:92",
+        "route": "/documents/:documentId/file",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
     "name": "Follow Ups",
     "canonicalKey": "follow ups",
     "aliases": [],
@@ -1617,384 +1824,14 @@
     ]
   },
   {
-    "name": "Gap Chemical Safety Checker Page",
-    "canonicalKey": "checker chemical gap safety",
-    "aliases": [
-      "Gap Chemical Safety Checker"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/gap-chemical-safety-checker",
-      "/gap/GapChemicalSafetyCheckerPage"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/gap-features.js:34",
-        "route": "/gap-chemical-safety-checker",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/gap/GapChemicalSafetyCheckerPage.jsx",
-        "route": "/gap/GapChemicalSafetyCheckerPage",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Gap Customer Churn Predictor Page",
-    "canonicalKey": "churn customer gap predictor",
-    "aliases": [
-      "Gap Customer Churn Predictor"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/gap-customer-churn-predictor",
-      "/gap/GapCustomerChurnPredictorPage"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/gap-features.js:45",
-        "route": "/gap-customer-churn-predictor",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/gap/GapCustomerChurnPredictorPage.jsx",
-        "route": "/gap/GapCustomerChurnPredictorPage",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Gap Customer Portal Page",
-    "canonicalKey": "customer gap portal",
-    "aliases": [
-      "Gap Customer Portal"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/gap-customer-portal",
-      "/gap/GapCustomerPortalPage"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/gap-features.js:108",
-        "route": "/gap-customer-portal",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/gap/GapCustomerPortalPage.jsx",
-        "route": "/gap/GapCustomerPortalPage",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Gap Equipment Maintenance Page",
-    "canonicalKey": "equipment gap maintenance",
-    "aliases": [
-      "Gap Equipment Maintenance"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/gap-equipment-maintenance",
-      "/gap/GapEquipmentMaintenancePage"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/gap-features.js:56",
-        "route": "/gap-equipment-maintenance",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/gap/GapEquipmentMaintenancePage.jsx",
-        "route": "/gap/GapEquipmentMaintenancePage",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Gap IOT Sensor Page",
-    "canonicalKey": "gap iot sensor",
-    "aliases": [
-      "Gap IOT Sensor"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/gap-iot-sensor",
-      "/gap/GapIotSensorPage"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/gap-features.js:101",
-        "route": "/gap-iot-sensor",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/gap/GapIotSensorPage.jsx",
-        "route": "/gap/GapIotSensorPage",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Gap Invoice Payment Prediction Page",
-    "canonicalKey": "gap invoice payment prediction",
-    "aliases": [
-      "Gap Invoice Payment Prediction"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/gap-invoice-payment-prediction",
-      "/gap/GapInvoicePaymentPredictionPage"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/gap-features.js:67",
-        "route": "/gap-invoice-payment-prediction",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/gap/GapInvoicePaymentPredictionPage.jsx",
-        "route": "/gap/GapInvoicePaymentPredictionPage",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Gap Mobile Technician Page",
-    "canonicalKey": "gap mobile technician",
-    "aliases": [
-      "Gap Mobile Technician"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/gap-mobile-technician",
-      "/gap/GapMobileTechnicianPage"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/gap-features.js:87",
-        "route": "/gap-mobile-technician",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/gap/GapMobileTechnicianPage.jsx",
-        "route": "/gap/GapMobileTechnicianPage",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Gap Payment Processor Page",
-    "canonicalKey": "gap payment processor",
-    "aliases": [
-      "Gap Payment Processor"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/gap-payment-processor",
-      "/gap/GapPaymentProcessorPage"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/gap-features.js:80",
-        "route": "/gap-payment-processor",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/gap/GapPaymentProcessorPage.jsx",
-        "route": "/gap/GapPaymentProcessorPage",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Gap Sms Email Dispatch Page",
-    "canonicalKey": "dispatch email gap sms",
-    "aliases": [
-      "Gap Sms Email Dispatch"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/gap-sms-email-dispatch",
-      "/gap/GapSmsEmailDispatchPage"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/gap-features.js:94",
-        "route": "/gap-sms-email-dispatch",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/gap/GapSmsEmailDispatchPage.jsx",
-        "route": "/gap/GapSmsEmailDispatchPage",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Gap Subscription Billing Page",
-    "canonicalKey": "billing gap subscription",
-    "aliases": [
-      "Gap Subscription Billing"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/gap-subscription-billing",
-      "/gap/GapSubscriptionBillingPage"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/gap-features.js:115",
-        "route": "/gap-subscription-billing",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/gap/GapSubscriptionBillingPage.jsx",
-        "route": "/gap/GapSubscriptionBillingPage",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Generate Follow Ups",
-    "canonicalKey": "follow generate ups",
+    "name": "Holds",
+    "canonicalKey": "hold",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/generate-follow-ups"
+      "/orders/:orderId/holds"
     ],
     "sourceProjects": [
       "pestControl"
@@ -2006,121 +1843,8 @@
       {
         "kind": "api",
         "sourceProject": "pestControl",
-        "path": "backend/src/routes/ai.js:437",
-        "route": "/generate-follow-ups",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Generate Quote",
-    "canonicalKey": "generate quote",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/generate-quote"
-    ],
-    "sourceProjects": [
-      "AIPressureWashingExteriorCleaning",
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/commercial-cleaning-operations",
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIPressureWashingExteriorCleaning",
-        "path": "server/routes/ai.js:224",
-        "route": "/generate-quote",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/ai.js:357",
-        "route": "/generate-quote",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "IOT Alert",
-    "canonicalKey": "alert iot",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/iot-alert"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/aiExtras.js:44",
-        "route": "/iot-alert",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "IOT Sensor",
-    "canonicalKey": "iot sensor",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/iot-sensor"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:128",
-        "route": "/gap/iot-sensor",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Identify Pest",
-    "canonicalKey": "identify pest",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/identify-pest"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/ai.js:43",
-        "route": "/identify-pest",
+        "path": "backend/src/routes/evidence.js:96",
+        "route": "/orders/:orderId/holds",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -2204,7 +1928,7 @@
   },
   {
     "name": "Images Controller",
-    "canonicalKey": "controller images",
+    "canonicalKey": "controller image",
     "aliases": [],
     "kinds": [
       "page"
@@ -2230,7 +1954,7 @@
   },
   {
     "name": "Images Helper",
-    "canonicalKey": "helper images",
+    "canonicalKey": "helper image",
     "aliases": [],
     "kinds": [
       "page"
@@ -2358,72 +2082,8 @@
     ]
   },
   {
-    "name": "Inspections",
-    "canonicalKey": "inspection",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/Inspections",
-      "/inspections"
-    ],
-    "sourceProjects": [
-      "AICommercialCleaningOperations",
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/commercial-cleaning-operations",
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AICommercialCleaningOperations",
-        "path": "frontend/src/App.js:56",
-        "route": "/inspections",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICommercialCleaningOperations",
-        "path": "frontend/src/components/Navbar.js:18",
-        "route": "/inspections",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICommercialCleaningOperations",
-        "path": "frontend/src/pages/Dashboard.js:31",
-        "route": "/inspections",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:107",
-        "route": "/inspections",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/components/Layout.jsx:25",
-        "route": "/inspections",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/Inspections.jsx",
-        "route": "/Inspections",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
     "name": "Integration With Youth Development Frameworks Ltad Cfs",
-    "canonicalKey": "cfs development frameworks integration ltad with youth",
+    "canonicalKey": "cfs development framework integration ltad with youth",
     "aliases": [],
     "kinds": [
       "page"
@@ -2443,32 +2103,6 @@
         "sourceProject": "AIYouthSportsLeagueManager",
         "path": "frontend/src/pages/Batch09/IntegrationWithYouthDevelopmentFrameworksLtadCfs.jsx",
         "route": "/Batch09/IntegrationWithYouthDevelopmentFrameworksLtadCfs",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Invoice Payment Prediction",
-    "canonicalKey": "invoice payment prediction",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/invoice-payment-prediction"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:124",
-        "route": "/gap/invoice-payment-prediction",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -2567,7 +2201,7 @@
   },
   {
     "name": "Links Html",
-    "canonicalKey": "html links",
+    "canonicalKey": "html link",
     "aliases": [],
     "kinds": [
       "page"
@@ -2665,32 +2299,6 @@
         "sourceProject": "AIYouthSportsLeagueManager",
         "path": "backend/src/routes/customFeatures.js:94",
         "route": "/ltad-alignment",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Mobile Technician",
-    "canonicalKey": "mobile technician",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/mobile-technician"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:126",
-        "route": "/gap/mobile-technician",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -2888,6 +2496,67 @@
     ]
   },
   {
+    "name": "Ocr",
+    "canonicalKey": "ocr",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/documents/:documentId/ocr"
+    ],
+    "sourceProjects": [
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/evidence.js:84",
+        "route": "/documents/:documentId/ocr",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Operations Readiness",
+    "canonicalKey": "operation readiness",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/operations-readiness"
+    ],
+    "sourceProjects": [
+      "laundryServices",
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/laundry-services",
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/runtimeAi.js:10",
+        "route": "/operations-readiness",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/runtimeAi.js:10",
+        "route": "/operations-readiness",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
     "name": "Overdue",
     "canonicalKey": "overdue",
     "aliases": [],
@@ -2986,7 +2655,7 @@
   },
   {
     "name": "Parent Volunteer Matching With League Needs Cfs",
-    "canonicalKey": "cfs league matching needs parent volunteer with",
+    "canonicalKey": "cfs league matching need parent volunteer with",
     "aliases": [],
     "kinds": [
       "page"
@@ -3006,32 +2675,6 @@
         "sourceProject": "AIYouthSportsLeagueManager",
         "path": "frontend/src/pages/Batch09/ParentVolunteerMatchingWithLeagueNeedsCfs.jsx",
         "route": "/Batch09/ParentVolunteerMatchingWithLeagueNeedsCfs",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Payment Processor",
-    "canonicalKey": "payment processor",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/payment-processor"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:125",
-        "route": "/gap/payment-processor",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -3086,13 +2729,6 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "laundryServices",
-        "path": "backend/src/routes/alterations.js:182",
-        "route": "/pending",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AICemeteryMemorialParkManager",
         "path": "server/routes/obituaries.js:87",
         "route": "/pending",
@@ -3104,6 +2740,13 @@
         "path": "server/routes/thankYouTracker.js:6",
         "route": "/pending",
         "originApp": "retail-commerce-consumer/funeral-home-operations-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/alterations.js:182",
+        "route": "/pending",
+        "originApp": "retail-commerce-consumer/laundry-services"
       },
       {
         "kind": "api",
@@ -3169,32 +2812,6 @@
         "sourceProject": "pestControl",
         "path": "backend/src/routes/properties.js:144",
         "route": "/:id/pest-issues",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Pest Library",
-    "canonicalKey": "library pest",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/pest-library"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/aiExtras.js:119",
-        "route": "/pest-library",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -3399,7 +3016,7 @@
   },
   {
     "name": "Postgame Summary Generation For Parents Cfs",
-    "canonicalKey": "cfs for generation parents postgame summary",
+    "canonicalKey": "cfs for generation parent postgame summary",
     "aliases": [],
     "kinds": [
       "page"
@@ -3450,32 +3067,6 @@
     ]
   },
   {
-    "name": "Predict Seasonal",
-    "canonicalKey": "predict seasonal",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/predict-seasonal"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/ai.js:281",
-        "route": "/predict-seasonal",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
     "name": "Predictions",
     "canonicalKey": "prediction",
     "aliases": [],
@@ -3503,7 +3094,7 @@
   },
   {
     "name": "Predictive Injury Risk Based On Play Patterns Cfs",
-    "canonicalKey": "based cfs injury on patterns play predictive risk",
+    "canonicalKey": "based cfs injury on pattern play predictive risk",
     "aliases": [],
     "kinds": [
       "page"
@@ -3601,280 +3192,6 @@
         "sourceProject": "AIYouthSportsLeagueManager",
         "path": "backend/src/routes/extensions.js:326",
         "route": "/ltad/progression",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Properties",
-    "canonicalKey": "property",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/Properties",
-      "/features/Properties",
-      "/properties"
-    ],
-    "sourceProjects": [
-      "AIPressureWashingExteriorCleaning",
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/commercial-cleaning-operations",
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIPressureWashingExteriorCleaning",
-        "path": "client/src/App.js:153",
-        "route": "/properties",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPressureWashingExteriorCleaning",
-        "path": "client/src/pages/Dashboard.js:7",
-        "route": "/properties",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPressureWashingExteriorCleaning",
-        "path": "client/src/pages/features/Properties.js",
-        "route": "/features/Properties",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:96",
-        "route": "/properties",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/components/Layout.jsx:14",
-        "route": "/properties",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/Properties.jsx",
-        "route": "/Properties",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Quote Request",
-    "canonicalKey": "quote request",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/portal/quote-request"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/aiExtras.js:77",
-        "route": "/portal/quote-request",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Quotes",
-    "canonicalKey": "quote",
-    "aliases": [
-      "Quote"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/Quotes",
-      "/dashboard/quotes",
-      "/features/Quotes",
-      "/freight/quote",
-      "/integrations/transport-provider/quote",
-      "/quote",
-      "/quotes",
-      "/rfqs/:id/quotes"
-    ],
-    "sourceProjects": [
-      "AIEquipmentRentalPlatform",
-      "AIFuneralHomeOperationsManager",
-      "AIInventoryForecasting",
-      "AIPressureWashingExteriorCleaning",
-      "AIWholesaleDistributionOptimizer",
-      "pestControl",
-      "repairShop"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/commercial-cleaning-operations",
-      "retail-commerce-consumer/funeral-home-operations-manager",
-      "retail-commerce-consumer/inventory-forecasting",
-      "retail-commerce-consumer/marketplace-builder-platform",
-      "retail-commerce-consumer/pricing-optimizer",
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIPressureWashingExteriorCleaning",
-        "path": "client/src/App.js:154",
-        "route": "/quotes",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPressureWashingExteriorCleaning",
-        "path": "client/src/pages/Dashboard.js:8",
-        "route": "/quotes",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPressureWashingExteriorCleaning",
-        "path": "client/src/pages/features/Quotes.js",
-        "route": "/features/Quotes",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIFuneralHomeOperationsManager",
-        "path": "server/routes/backlog.js:129",
-        "route": "/integrations/transport-provider/quote",
-        "originApp": "retail-commerce-consumer/funeral-home-operations-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:106",
-        "route": "/quotes",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/components/Layout.jsx:24",
-        "route": "/quotes",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/Quotes.jsx",
-        "route": "/Quotes",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "repairShop",
-        "path": "src/app/(dashboard)/dashboard/quotes/page.tsx",
-        "route": "/dashboard/quotes",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIInventoryForecasting",
-        "path": "backend/src/routes/supplierMarketplace.js:111",
-        "route": "/rfqs/:id/quotes",
-        "originApp": "retail-commerce-consumer/inventory-forecasting"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIInventoryForecasting",
-        "path": "backend/src/routes/supplierMarketplace.js:97",
-        "route": "/rfqs/:id/quotes",
-        "originApp": "retail-commerce-consumer/inventory-forecasting"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIEquipmentRentalPlatform",
-        "path": "backend/routes/p2pInsurance.js:9",
-        "route": "/quote",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIEquipmentRentalPlatform",
-        "path": "backend/routes/seasonalPricing.js:17",
-        "route": "/quote",
-        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIWholesaleDistributionOptimizer",
-        "path": "server/routes/integrations.js:59",
-        "route": "/freight/quote",
-        "originApp": "retail-commerce-consumer/pricing-optimizer"
-      }
-    ]
-  },
-  {
-    "name": "Recommend Treatment",
-    "canonicalKey": "recommend treatment",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/recommend-treatment"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/ai.js:135",
-        "route": "/recommend-treatment",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Recommend Upsell",
-    "canonicalKey": "recommend upsell",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/recommend-upsell"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/ai.js:502",
-        "route": "/recommend-upsell",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -4089,7 +3406,7 @@
       {
         "kind": "api",
         "sourceProject": "footTruck",
-        "path": "backend/src/routes/events.js:212",
+        "path": "backend/src/routes/events.js:211",
         "route": "/truck/:truckId/registrations",
         "originApp": "retail-commerce-consumer/food-flow-order"
       }
@@ -4097,7 +3414,7 @@
   },
   {
     "name": "Registrations Controller",
-    "canonicalKey": "controller registrations",
+    "canonicalKey": "controller registration",
     "aliases": [],
     "kinds": [
       "page"
@@ -4158,6 +3475,61 @@
     ]
   },
   {
+    "name": "Release",
+    "canonicalKey": "release",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/release",
+      "/holds/:holdId/release",
+      "/plans/:id/release"
+    ],
+    "sourceProjects": [
+      "AIBakeryProductionManager",
+      "AIPawnShopSecondhandDealer",
+      "laundryServices",
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/food-bank-pantry-manager",
+      "retail-commerce-consumer/laundry-services",
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/lockers.js:223",
+        "route": "/:id/release",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/evidence.js:100",
+        "route": "/holds/:holdId/release",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/hold-periods.js:136",
+        "route": "/:id/release",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIBakeryProductionManager",
+        "path": "backend/routes/governedProduction.js:4",
+        "route": "/plans/:id/release",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      }
+    ]
+  },
+  {
     "name": "Renew",
     "canonicalKey": "renew",
     "aliases": [],
@@ -4165,8 +3537,7 @@
       "api"
     ],
     "routes": [
-      "/:id/renew",
-      "/subscriptions/:id/renew"
+      "/:id/renew"
     ],
     "sourceProjects": [
       "footTruck",
@@ -4180,13 +3551,6 @@
       {
         "kind": "api",
         "sourceProject": "pestControl",
-        "path": "backend/src/routes/aiExtras.js:108",
-        "route": "/subscriptions/:id/renew",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
         "path": "backend/src/routes/contracts.js:180",
         "route": "/:id/renew",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
@@ -4194,7 +3558,7 @@
       {
         "kind": "api",
         "sourceProject": "footTruck",
-        "path": "backend/src/routes/permits.js:241",
+        "path": "backend/src/routes/permits.js:240",
         "route": "/:id/renew",
         "originApp": "retail-commerce-consumer/food-flow-order"
       }
@@ -4230,17 +3594,17 @@
       },
       {
         "kind": "api",
-        "sourceProject": "ai-food-flow-order",
-        "path": "server/src/routes/orders.ts:32",
-        "route": "/:id/reorder",
-        "originApp": "retail-commerce-consumer/food-flow-order"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AICommercialKitchenEquipmentMaintenance",
         "path": "backend/routes/parts.js:181",
         "route": "/:id/reorder",
         "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai-food-flow-order",
+        "path": "server/src/routes/orders.ts:32",
+        "route": "/:id/reorder",
+        "originApp": "retail-commerce-consumer/food-flow-order"
       }
     ]
   },
@@ -4272,7 +3636,7 @@
   },
   {
     "name": "Reset Password Instructions Html",
-    "canonicalKey": "html instructions password reset",
+    "canonicalKey": "html instruction password reset",
     "aliases": [],
     "kinds": [
       "page"
@@ -4292,6 +3656,32 @@
         "sourceProject": "photoapp-eakarsu",
         "path": "app/views/devise/mailer/reset_password_instructions.html.erb",
         "route": "/views/devise/mailer/reset_password_instructions.html",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Retention Policies",
+    "canonicalKey": "policy retention",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/admin/retention-policies"
+    ],
+    "sourceProjects": [
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/evidence.js:171",
+        "route": "/admin/retention-policies",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -4318,6 +3708,32 @@
         "sourceProject": "pestControl",
         "path": "backend/src/routes/serviceOrders.js:244",
         "route": "/:id/retreatment",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Retry",
+    "canonicalKey": "retry",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/operations/:operationId/retry"
+    ],
+    "sourceProjects": [
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/evidence.js:116",
+        "route": "/operations/:operationId/retry",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -4375,120 +3791,8 @@
     ]
   },
   {
-    "name": "Routes",
-    "canonicalKey": "route",
-    "aliases": [],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/Routes",
-      "/routes",
-      "routes"
-    ],
-    "sourceProjects": [
-      "AICommercialCleaningOperations",
-      "AIVendingMachineNetworkManager",
-      "laundryServices",
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
-      "retail-commerce-consumer/commercial-cleaning-operations",
-      "retail-commerce-consumer/laundry-services",
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "laundryServices",
-        "path": "backend/src/routes/reports.js:122",
-        "route": "/routes",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "laundryServices",
-        "path": "frontend/src/App.jsx:83",
-        "route": "routes",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "laundryServices",
-        "path": "frontend/src/pages/Routes.jsx",
-        "route": "/Routes",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICommercialCleaningOperations",
-        "path": "frontend/src/App.js:54",
-        "route": "/routes",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICommercialCleaningOperations",
-        "path": "frontend/src/components/Navbar.js:16",
-        "route": "/routes",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICommercialCleaningOperations",
-        "path": "frontend/src/pages/Dashboard.js:19",
-        "route": "/routes",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:104",
-        "route": "/routes",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/components/Layout.jsx:21",
-        "route": "/routes",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/Routes.jsx",
-        "route": "/Routes",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "frontend/src/App.jsx:67",
-        "route": "routes",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "frontend/src/components/Layout.jsx:12",
-        "route": "/routes",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "frontend/src/pages/Dashboard.jsx:11",
-        "route": "/routes",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      }
-    ]
-  },
-  {
     "name": "Sales Pipeline",
-    "canonicalKey": "pipeline sales",
+    "canonicalKey": "pipeline sale",
     "aliases": [],
     "kinds": [
       "api"
@@ -4536,7 +3840,7 @@
       {
         "kind": "api",
         "sourceProject": "Boulevard",
-        "path": "server/src/routes/ai.ts:343",
+        "path": "server/src/routes/ai.ts:338",
         "route": "/schedule-optimizer",
         "originApp": "retail-commerce-consumer/laundry-services"
       },
@@ -4695,111 +3999,6 @@
     ]
   },
   {
-    "name": "Send",
-    "canonicalKey": "send",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/:id/send",
-      "/edi/send",
-      "/invoices/:id/send",
-      "/notifications/send"
-    ],
-    "sourceProjects": [
-      "AIBreweryCraftBeverageOps",
-      "AIPawnShopSecondhandDealer",
-      "AIWholesaleDistributionOptimizer",
-      "cateringService",
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
-      "retail-commerce-consumer/food-flow-order",
-      "retail-commerce-consumer/pricing-optimizer",
-      "retail-commerce-consumer/recipe-meal-planner",
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/invoices.js:253",
-        "route": "/:id/send",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/quotes.js:196",
-        "route": "/:id/send",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPawnShopSecondhandDealer",
-        "path": "server/routes/notifications.js:179",
-        "route": "/:id/send",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIWholesaleDistributionOptimizer",
-        "path": "server/routes/integrations.js:64",
-        "route": "/edi/send",
-        "originApp": "retail-commerce-consumer/pricing-optimizer"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIBreweryCraftBeverageOps",
-        "path": "backend/routes/extensions.js:118",
-        "route": "/notifications/send",
-        "originApp": "retail-commerce-consumer/food-flow-order"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "cateringService",
-        "path": "backend/src/routes/billing.js:164",
-        "route": "/invoices/:id/send",
-        "originApp": "retail-commerce-consumer/recipe-meal-planner"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "cateringService",
-        "path": "backend/src/routes/proposals.js:148",
-        "route": "/:id/send",
-        "originApp": "retail-commerce-consumer/recipe-meal-planner"
-      }
-    ]
-  },
-  {
-    "name": "Service Area Map",
-    "canonicalKey": "area map service",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/service-area-map"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/customViews.js:26",
-        "route": "/service-area-map",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
     "name": "Service Chart",
     "canonicalKey": "chart service",
     "aliases": [],
@@ -4852,83 +4051,6 @@
     ]
   },
   {
-    "name": "Service Orders",
-    "canonicalKey": "order service",
-    "aliases": [
-      "Service Order Detail"
-    ],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/ServiceOrderDetail",
-      "/ServiceOrders",
-      "/service-orders"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/ServiceOrderDetail.jsx",
-        "route": "/ServiceOrderDetail",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:99",
-        "route": "/service-orders",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/components/Layout.jsx:17",
-        "route": "/service-orders",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/ServiceOrders.jsx",
-        "route": "/ServiceOrders",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Service Report Pdf",
-    "canonicalKey": "pdf report service",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/service-report-pdf"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/customViews.js:122",
-        "route": "/service-report-pdf",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
     "name": "Severities",
     "canonicalKey": "severity",
     "aliases": [],
@@ -4950,6 +4072,42 @@
         "sourceProject": "pestControl",
         "path": "backend/src/routes/pests.js:311",
         "route": "/meta/severities",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Signatures",
+    "canonicalKey": "signature",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:claimId/signatures",
+      "/documents/:documentId/signatures"
+    ],
+    "sourceProjects": [
+      "laundryServices",
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/laundry-services",
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/damageClaims.js:189",
+        "route": "/:claimId/signatures",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/evidence.js:88",
+        "route": "/documents/:documentId/signatures",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -4982,7 +4140,7 @@
   },
   {
     "name": "Skill Certification Coaching Credentials Gap Non",
-    "canonicalKey": "certification coaching credentials gap non skill",
+    "canonicalKey": "certification coaching credential gap non skill",
     "aliases": [],
     "kinds": [
       "page"
@@ -5002,32 +4160,6 @@
         "sourceProject": "AIYouthSportsLeagueManager",
         "path": "frontend/src/pages/Batch09/SkillCertificationCoachingCredentialsGapNon.jsx",
         "route": "/Batch09/SkillCertificationCoachingCredentialsGapNon",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Sms Email Dispatch",
-    "canonicalKey": "dispatch email sms",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/sms-email-dispatch"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:127",
-        "route": "/gap/sms-email-dispatch",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -5112,7 +4244,7 @@
   },
   {
     "name": "Spectator Experience Optimization Concessions Seating Cfs",
-    "canonicalKey": "cfs concessions experience optimization seating spectator",
+    "canonicalKey": "cfs concession experience optimization seating spectator",
     "aliases": [],
     "kinds": [
       "page"
@@ -5197,96 +4329,6 @@
     ]
   },
   {
-    "name": "Submit",
-    "canonicalKey": "submit",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/:id/submit",
-      "/submit",
-      "/usage-reports/:id/submit"
-    ],
-    "sourceProjects": [
-      "AICemeteryMemorialParkManager",
-      "AIFoodBankPantryManager",
-      "AIPawnShopSecondhandDealer",
-      "footTruck",
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/cemetery-memorial-park-manager",
-      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
-      "retail-commerce-consumer/food-bank-pantry-manager",
-      "retail-commerce-consumer/food-flow-order",
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AICemeteryMemorialParkManager",
-        "path": "server/routes/obituaries.js:197",
-        "route": "/:id/submit",
-        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/compliance.js:326",
-        "route": "/usage-reports/:id/submit",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPawnShopSecondhandDealer",
-        "path": "server/routes/police-reports.js:161",
-        "route": "/:id/submit",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIFoodBankPantryManager",
-        "path": "backend/routes/needsAssessment.js:6",
-        "route": "/submit",
-        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "footTruck",
-        "path": "backend/src/routes/supplierOrdering.js:57",
-        "route": "/submit",
-        "originApp": "retail-commerce-consumer/food-flow-order"
-      }
-    ]
-  },
-  {
-    "name": "Subscription Billing",
-    "canonicalKey": "billing subscription",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/subscription-billing"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:130",
-        "route": "/gap/subscription-billing",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
     "name": "Team Balancing",
     "canonicalKey": "balancing team",
     "aliases": [],
@@ -5323,7 +4365,7 @@
   },
   {
     "name": "Team Standings Chart",
-    "canonicalKey": "chart standings team",
+    "canonicalKey": "chart standing team",
     "aliases": [],
     "kinds": [
       "api"
@@ -5422,116 +4464,6 @@
     ]
   },
   {
-    "name": "Technicians",
-    "canonicalKey": "technician",
-    "aliases": [
-      "Technician App"
-    ],
-    "kinds": [
-      "api",
-      "navigation",
-      "page"
-    ],
-    "routes": [
-      "/:id/technicians",
-      "/TechnicianApp",
-      "/Technicians",
-      "/dashboard/reports/technicians",
-      "/dashboard/technicians",
-      "/technician",
-      "/technicians"
-    ],
-    "sourceProjects": [
-      "AICommercialKitchenEquipmentMaintenance",
-      "homeservices",
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/classifytravelersecurity",
-      "retail-commerce-consumer/local-service-directory",
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "homeservices",
-        "path": "src/components/layout/Sidebar.tsx:37",
-        "route": "",
-        "originApp": "retail-commerce-consumer/local-service-directory"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "homeservices",
-        "path": "src/app/dashboard/reports/technicians/page.tsx",
-        "route": "/dashboard/reports/technicians",
-        "originApp": "retail-commerce-consumer/local-service-directory"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "homeservices",
-        "path": "src/app/dashboard/technicians/page.tsx",
-        "route": "/dashboard/technicians",
-        "originApp": "retail-commerce-consumer/local-service-directory"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/TechnicianApp.jsx",
-        "route": "/TechnicianApp",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/territories.js:91",
-        "route": "/:id/technicians",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/TechnicianApp.jsx:399",
-        "route": "/technician",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/App.jsx:102",
-        "route": "/technicians",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/components/Layout.jsx:19",
-        "route": "/technicians",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pestControl",
-        "path": "frontend/src/pages/Technicians.jsx",
-        "route": "/Technicians",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICommercialKitchenEquipmentMaintenance",
-        "path": "frontend/src/App.jsx:82",
-        "route": "/technicians",
-        "originApp": "retail-commerce-consumer/classifytravelersecurity"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICommercialKitchenEquipmentMaintenance",
-        "path": "frontend/src/components/Layout.jsx:36",
-        "route": "/technicians",
-        "originApp": "retail-commerce-consumer/classifytravelersecurity"
-      }
-    ]
-  },
-  {
     "name": "Tournamentbracket Support",
     "canonicalKey": "support tournamentbracket",
     "aliases": [],
@@ -5579,32 +4511,6 @@
         "sourceProject": "AIYouthSportsLeagueManager",
         "path": "frontend/src/pages/Batch09/TournamentbracketSupportGapNon.jsx",
         "route": "/Batch09/TournamentbracketSupportGapNon",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      }
-    ]
-  },
-  {
-    "name": "Treatment Calendar",
-    "canonicalKey": "calendar treatment",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/treatment-calendar"
-    ],
-    "sourceProjects": [
-      "pestControl"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/youth-sports-league-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/customViews.js:60",
-        "route": "/treatment-calendar",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
@@ -5832,7 +4738,7 @@
   },
   {
     "name": "Unlock Instructions Html",
-    "canonicalKey": "html instructions unlock",
+    "canonicalKey": "html instruction unlock",
     "aliases": [],
     "kinds": [
       "page"
@@ -5910,6 +4816,109 @@
         "path": "test/models/user_test.rb",
         "route": "",
         "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      }
+    ]
+  },
+  {
+    "name": "Verify",
+    "canonicalKey": "verify",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:claimId/audit/verify",
+      "/orders/:orderId/audit/verify",
+      "/verify",
+      "/whatsapp/verify"
+    ],
+    "sourceProjects": [
+      "AIFitnessCoach",
+      "AITravelItineraryPlanner",
+      "GenericOrderingServiceEnhanced",
+      "laundryServices",
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/classifytravelersecurity",
+      "retail-commerce-consumer/generic-ordering-service-enhanced",
+      "retail-commerce-consumer/laundry-services",
+      "retail-commerce-consumer/pet-health-monitor",
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "GenericOrderingServiceEnhanced",
+        "path": "backend/app/routers/multi_channel_intake.py:70",
+        "route": "/whatsapp/verify",
+        "originApp": "retail-commerce-consumer/generic-ordering-service-enhanced"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/damageClaims.js:213",
+        "route": "/:claimId/audit/verify",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFitnessCoach",
+        "path": "server/routes/auth.js:105",
+        "route": "/verify",
+        "originApp": "retail-commerce-consumer/pet-health-monitor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/evidence.js:120",
+        "route": "/orders/:orderId/audit/verify",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITravelItineraryPlanner",
+        "path": "backend/src/routes/auth.js:15",
+        "route": "/verify",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      }
+    ]
+  },
+  {
+    "name": "Versions",
+    "canonicalKey": "version",
+    "aliases": [
+      "Version"
+    ],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/documents/:documentId/versions",
+      "/menus/:menuRef/versions/:version"
+    ],
+    "sourceProjects": [
+      "AIMenuDigitizer",
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/recipe-meal-planner",
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/evidence.js:73",
+        "route": "/documents/:documentId/versions",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMenuDigitizer",
+        "path": "backend/src/routes/menuWorkflow.ts:9",
+        "route": "/menus/:menuRef/versions/:version",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
       }
     ]
   },
